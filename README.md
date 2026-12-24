@@ -2,13 +2,15 @@
 
 **低模建模  /  UV 像素重绘  /  装配自检  /  游戏接入**
 
-[美术手记与早期概念稿](art/history/README.md) · [使用 Skill](skills/pixel-3d-workflow/SKILL.md) · [20 步图解](#model) · [完整军械图鉴](art/armory/README.md) · [城楼修复](#gate) · [自检报告](evidence/README.md) · [快速运行](#run)
+[美术手记与早期概念稿](art/history/README.md) · [界面沿革 · 25 组对照](art/ui/README.md) · [使用 Skill](skills/pixel-3d-workflow/SKILL.md) · [20 步图解](#model) · [完整军械图鉴](art/armory/README.md) · [城楼修复](#gate) · [自检报告](evidence/README.md) · [快速运行](#run)
 
 ![月下山谷中的象棋战场，远处城关与旗灯](art/cover.png)
 
 *R66　山涧穿过河界，棋线直接落在青石上。*
 
 [从第一枚红帅到月下云崖关](art/history/README.md)　从白字红圆和三张概念稿开始，看棋盘怎样一步步长成山谷。
+
+[《孤帅》界面沿革](art/ui/README.md)　并排看两次开局、手机仓库和像素按钮的变化。图册收录 47 张图片，另附可离线翻阅的 HTML。
 
 《孤帅》里有两处细节改变了整套做法。一把左轮转过去时，亮边一直粘在枪管上。一座城楼从正面看，二层像是压进了屋顶。下面跟着同一块握片和同一座城楼，逐步看清问题出在哪一步。
 
