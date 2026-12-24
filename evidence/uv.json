@@ -1,0 +1,13 @@
+{
+  "ok": true,
+  "charts": 91,
+  "withoutCenters": 0,
+  "colors": 10,
+  "covered": 6926,
+  "holes": 0,
+  "fixed": 0,
+  "unresolved": 0,
+  "samples": 178332,
+  "missed": 0,
+  "crossing": 0
+}

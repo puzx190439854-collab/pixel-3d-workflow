@@ -1,0 +1,4 @@
+interface:
+  display_name: "像素 3D 美术 · 建模与拼接自检"
+  short_description: "用低模、UV 和限色像素图制作三维场景，检查穿模、悬空、接缝与实机取景"
+  default_prompt: "用 $pixel-3d-workflow 制作或检查一组像素 3D 模型，用多视角图和接缝检测结果说明是否可以接入游戏。"
