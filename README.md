@@ -2,7 +2,7 @@
 
 **低模建模  /  UV 像素重绘  /  装配自检  /  游戏接入**
 
-[使用 Skill](skills/pixel-3d-workflow/SKILL.md) · [20 步图解](#model) · [城楼修复](#gate) · [自检报告](evidence/README.md) · [快速运行](#run)
+[使用 Skill](skills/pixel-3d-workflow/SKILL.md) · [20 步图解](#model) · [完整军械图鉴](art/armory/README.md) · [城楼修复](#gate) · [自检报告](evidence/README.md) · [快速运行](#run)
 
 ![月下山谷中的象棋战场，远处城关与旗灯](art/cover.png)
 
@@ -13,6 +13,12 @@
 <p align="center"><img src="art/gate.gif" alt="城楼七秒环视" width="67%"> <img src="art/20-aim.png" alt="R67 竖屏选取目标" width="24%"></p>
 
 > 旧版有 80 个瓦面三角形进入二层墙身，修复后为 0。四个柱脚共检查 36 个点，全部落在允许的支承区间。 [查看检测条件与反例](evidence/README.md)
+
+## 军械与道具图鉴
+
+![15 件新增 3D 军械成品总览](art/armory/catalog.png)
+
+**17 个正式图鉴条目**：16 个 3D 道具与白手套（28×28 双帧）。[查看全部道具、七机位成品和逐件制作八步](art/armory/README.md)。
 
 <a id="model"></a>
 
