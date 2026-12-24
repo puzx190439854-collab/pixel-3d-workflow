@@ -2,11 +2,13 @@
 
 **低模建模  /  UV 像素重绘  /  装配自检  /  游戏接入**
 
-[使用 Skill](skills/pixel-3d-workflow/SKILL.md) · [20 步图解](#model) · [完整军械图鉴](art/armory/README.md) · [城楼修复](#gate) · [自检报告](evidence/README.md) · [快速运行](#run)
+[六天的美术手记](art/history/README.md) · [使用 Skill](skills/pixel-3d-workflow/SKILL.md) · [20 步图解](#model) · [完整军械图鉴](art/armory/README.md) · [城楼修复](#gate) · [自检报告](evidence/README.md) · [快速运行](#run)
 
 ![月下山谷中的象棋战场，远处城关与旗灯](art/cover.png)
 
 *R66　山涧穿过河界，棋线直接落在青石上。*
+
+[从秋山沙盘到月下云崖关](art/history/README.md)　沿着六天的画稿，回看白手套、左轮和山谷怎样一步步定形。
 
 《孤帅》里有两处细节改变了整套做法。一把左轮转过去时，亮边一直粘在枪管上。一座城楼从正面看，二层像是压进了屋顶。下面跟着同一块握片和同一座城楼，逐步看清问题出在哪一步。
 
