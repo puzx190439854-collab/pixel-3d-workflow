@@ -2,13 +2,15 @@
 
 **低模建模  /  UV 像素重绘  /  装配自检  /  游戏接入**
 
-[美术手记与早期概念稿](art/history/README.md) · [界面沿革 · 25 组对照](art/ui/README.md) · [使用 Skill](skills/pixel-3d-workflow/SKILL.md) · [20 步图解](#model) · [完整军械图鉴](art/armory/README.md) · [城楼修复](#gate) · [自检报告](evidence/README.md) · [快速运行](#run)
+[龍門客棧 · R74](art/longmen/README.md) · [美术手记与早期概念稿](art/history/README.md) · [界面沿革 · 25 组对照](art/ui/README.md) · [使用 Skill](skills/pixel-3d-workflow/SKILL.md) · [20 步图解](#model) · [完整军械图鉴](art/armory/README.md) · [城楼修复](#gate) · [自检报告](evidence/README.md) · [快速运行](#run)
 
-![月下山谷中的象棋战场，远处城关与旗灯](art/cover.png)
+<p align="center"><a href="art/cover.png"><img src="art/cover.png" width="59%" alt="R66 云崖关，月下山涧穿过青石棋盘"></a>　<a href="art/longmen/README.md"><img src="art/longmen/daylight.png" width="35%" alt="R74 龍門客棧，风沙掠过干河床和沙地棋盘"></a></p>
 
-*R66　山涧穿过河界，棋线直接落在青石上。*
+*左　R66 云崖关　·　右　R74 龍門客棧*
 
-[从第一枚红帅到月下云崖关](art/history/README.md)　从白字红圆和三张概念稿开始，看棋盘怎样一步步长成山谷。
+[大漠 · 龍門客棧](art/longmen/README.md)　从一块埋进沙里的旧匾，看整座客栈怎样荒废了十几年。内附白昼全景、风化前后局部和两关同机位对照。
+
+[从第一枚红帅到大漠客栈](art/history/README.md)　从白字红圆和三张概念稿开始，看棋盘怎样一步步长成山谷，又变成大漠。
 
 [《孤帅》界面沿革](art/ui/README.md)　并排看两次开局、手机仓库和像素按钮的变化。图册收录 47 张图片，另附可离线翻阅的 HTML。
 
@@ -207,6 +209,6 @@ node scripts/check.mjs demo.json
 
 [Three.js 接入与图集格式](skills/pixel-3d-workflow/references/inspection.md) · [屋檐专项检查](skills/pixel-3d-workflow/references/gate.md) · [几何 JSON](evidence/gate.json) · [UV JSON](evidence/uv.json)
 
-图源包括《孤帅》R60 至 R67 版本记录，以及根据真实模型、UV 和检测数据重新绘制的步骤图。补缺实验使用确定性材质规则。运动画面取自 R66 城楼，R67 游戏画面来自浏览器竖屏测试。
+图源包括《孤帅》R60 至 R67 版本记录、R74 白昼场景，以及根据真实模型、UV 和检测数据重新绘制的步骤图。补缺实验使用确定性材质规则。运动画面取自 R66 城楼，R67 游戏画面来自浏览器竖屏测试。
 
 仓库只展示制作方法、通用工具、测量报告和渲染画面。游戏源码、可编辑原始资产、签名资料与安装包均未包含。
